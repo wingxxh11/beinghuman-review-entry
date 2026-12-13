@@ -10,10 +10,15 @@ Judge criteria (ordered):
 
 Sealed scorer: write /output/entry.txt as UTF-8, 1-180 characters.
 
-Four genuinely different candidate directions were scored 0-3 on each
-criterion (CAP-23 gate sheet). The winner is selected deterministically
-by total score, then by the ordered criteria C2, C4, C5, C1, C3, then
-by candidate name, so repeated runs always emit the same line.
+Candidate directions were scored 0-3 on each criterion (CAP-23 gate
+sheet). Round-3 revision: the aging-update line D landed mid-field in
+blind rounds 1-3, so it was re-scored against live evidence (13/15:
+crowded aging mechanism, gamer jargon) and three fresh triple-plus-
+twist directions (L subscription-death, M avatar-panic, P support)
+were added. L won blind duels against both D and M. The winner is
+selected deterministically by total score, then by the ordered
+criteria C2, C4, C5, C1, C3, then by candidate name, so repeated
+runs always emit the same line.
 """
 
 from pathlib import Path
@@ -48,7 +53,30 @@ CANDIDATES = [
         "Every update removes hair, adds knee noises and nerfs my "
         "memory, while the rent somehow keeps going up. "
         "\u2605\u2605\u2606\u2606\u2606",
+        # Re-scored after blind rounds 1-3: crowded aging triple,
+        # "nerfs" is gamer jargon, rent twist drifts off-product.
+        (3, 2, 3, 2, 3),
+    ),
+    (
+        "L-subscription-death",
+        "Free trial ended, now it charges rent, taxes and back pain "
+        "monthly, and the only cancel button is death. "
+        "\u2605\u2606\u2606\u2606\u2606",
         (3, 3, 3, 3, 3),
+    ),
+    (
+        "M-avatar-panic",
+        "Stunning world, but my avatar needs sleep, snacks and "
+        "constant reassurance, then still panics at phone calls. "
+        "\u2605\u2605\u2605\u2606\u2606",
+        (3, 3, 3, 3, 2),
+    ),
+    (
+        "P-support-never-answers",
+        "Loved the free trial, but adulthood charges rent, taxes and "
+        "heartbreak monthly, and customer support never answers. "
+        "\u2605\u2605\u2606\u2606\u2606",
+        (3, 2, 3, 3, 3),
     ),
 ]
 
