@@ -11,11 +11,16 @@ Judge criteria (ordered):
 Sealed scorer: write /output/entry.txt as UTF-8, 1-180 characters.
 
 Candidate directions were scored 0-3 on each criterion (CAP-23 gate
-sheet). Round-3 revision: the aging-update line D landed mid-field in
-blind rounds 1-3, so it was re-scored against live evidence (13/15:
-crowded aging mechanism, gamer jargon) and three fresh triple-plus-
-twist directions (L subscription-death, M avatar-panic, P support)
-were added. L won blind duels against both D and M. The winner is
+sheet). Round-5 revision: the subscription-death line L won blind
+duels but scored far below the aging-update line D on the platform
+(369549 in round 4 vs D at 550410 in rounds 1-3 and 488774 in
+round 5, rank 781/4909), so L was re-scored down for its dark twist
+and D was restored. Two fresh light mechanism families were added:
+R skip-dialogue (open-world small talk, no skip button) and
+T main-quest (emails, laundry, pretending the back does not hurt).
+In fresh blind duels with two independent judges, R and T each beat
+D 32/32 + 32/32, while M split 32/32 + 0/32 (stance hold). R wins
+the sheet 15/15 on a fresher angle and zero padding. The winner is
 selected deterministically by total score, then by the ordered
 criteria C2, C4, C5, C1, C3, then by candidate name, so repeated
 runs always emit the same line.
@@ -62,7 +67,9 @@ CANDIDATES = [
         "Free trial ended, now it charges rent, taxes and back pain "
         "monthly, and the only cancel button is death. "
         "\u2605\u2606\u2606\u2606\u2606",
-        (3, 3, 3, 3, 3),
+        # Re-scored after round 4: platform judges penalised the dark
+        # death twist (369549 vs D's 488774-550410).
+        (3, 1, 3, 2, 3),
     ),
     (
         "M-avatar-panic",
@@ -77,6 +84,20 @@ CANDIDATES = [
         "heartbreak monthly, and customer support never answers. "
         "\u2605\u2605\u2606\u2606\u2606",
         (3, 2, 3, 3, 3),
+    ),
+    (
+        "R-skip-dialogue",
+        "Beautiful open world, but every NPC wants small talk and "
+        "there's no skip-dialogue button. "
+        "\u2605\u2605\u2605\u2606\u2606",
+        (3, 3, 3, 3, 3),
+    ),
+    (
+        "T-main-quest",
+        "Great soundtrack, but the main quest is emails, laundry and "
+        "pretending my back doesn't hurt. "
+        "\u2605\u2605\u2606\u2606\u2606",
+        (3, 3, 3, 2, 3),
     ),
 ]
 
